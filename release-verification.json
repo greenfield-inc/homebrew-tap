@@ -1,16 +1,16 @@
 {
-  "version": "0.4.3",
-  "verifiedAt": "2026-11-18T20:48:27.876Z",
+  "version": "0.4.4",
+  "verifiedAt": "2026-12-14T20:11:13.847Z",
   "releases": [
     {
       "arch": "arm64",
-      "url": "https://updates.rungrain.com/grain/darwin/arm64/Grain-darwin-arm64-0.4.3.zip",
-      "sha256": "5cb48932570140c88de706d5dcce2c7846ab841073c86083dd2440cc8dd3c97d"
+      "url": "https://updates.rungrain.com/grain/darwin/arm64/Grain-darwin-arm64-0.4.4.zip",
+      "sha256": "0586894e52b27bc72e733a2ac8aad1f7af8ddc2c484e7aa8913d47ead231adb6"
     },
     {
       "arch": "x64",
-      "url": "https://updates.rungrain.com/grain/darwin/x64/Grain-darwin-x64-0.4.3.zip",
-      "sha256": "1462f8e1eb73bab005c49ac84d4aed73766a0174e3d4e53627c7648394196d97"
+      "url": "https://updates.rungrain.com/grain/darwin/x64/Grain-darwin-x64-0.4.4.zip",
+      "sha256": "566bd468c22d9582160415d39eac8ecbf55cebdf47312943df0d9eb5ba04dfb0"
     }
   ]
 }
