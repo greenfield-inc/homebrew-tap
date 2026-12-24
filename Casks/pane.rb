@@ -1,9 +1,9 @@
 cask "pane" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.4.290"
-  sha256 arm:   "f36e5845082de270cf29776944237ffdadefcc96775f4426791d3ef2b5352ae7",
-         intel: "6e9108240b00132b3929697f6ed0cd62adeec03e01873a8c67082dc7e6b83a0d"
+  version "2.4.291"
+  sha256 arm:   "8d9b97f315465ca095c72bfc3d4c3e4c2da6af8a1d209bc6043a96f4614e76e8",
+         intel: "0a24953d31dbfa6d49949eb8660cdcd41af9a858fef2fe3843a2cb8346fe8c84"
 
   url "https://github.com/greenfield-inc/Pane/releases/download/v#{version}/Pane-#{version}-macOS-#{arch}.dmg"
   name "Pane"
