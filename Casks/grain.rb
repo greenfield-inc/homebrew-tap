@@ -1,9 +1,9 @@
 cask "grain" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.4.9"
-  sha256 arm:   "f1c43cdf2bb1534eef59464e1f095d032a2390ee52c54ce26f78d1d929fb54eb",
-         intel: "8b5dc235786fdc862381f17d8d0b85b33a5d3b83af1674e21cfedb2dfaad17cb"
+  version "0.4.10"
+  sha256 arm:   "b5c584f25b01feb2894cb0ade18a2c31bcc580e4595dc0bafda8e766d5461d08",
+         intel: "2d6ed54ceda6ded740992ebde6309472bfb63ac88973656745d769a16de4244a"
 
   url "https://updates.rungrain.com/grain/darwin/#{arch}/Grain-darwin-#{arch}-#{version}.zip"
   name "Grain"
